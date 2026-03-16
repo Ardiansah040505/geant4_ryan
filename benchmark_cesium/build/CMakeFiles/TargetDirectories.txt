@@ -1,0 +1,3 @@
+/home/ryan-diferensial/Learning_code/benchmark_cesium/build/CMakeFiles/benchmark.dir
+/home/ryan-diferensial/Learning_code/benchmark_cesium/build/CMakeFiles/edit_cache.dir
+/home/ryan-diferensial/Learning_code/benchmark_cesium/build/CMakeFiles/rebuild_cache.dir
