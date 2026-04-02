@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ryan-diferensial/Learning_code/crack_detector_v2
+CMAKE_SOURCE_DIR = /home/ryan-diferensial/Learning_code/crack_detector_v3
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ryan-diferensial/Learning_code/crack_detector_v2/build
+CMAKE_BINARY_DIR = /home/ryan-diferensial/Learning_code/crack_detector_v3/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_detector_v2/build/CMakeFiles /home/ryan-diferensial/Learning_code/crack_detector_v2/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_detector_v3/build/CMakeFiles /home/ryan-diferensial/Learning_code/crack_detector_v3/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_detector_v2/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_detector_v3/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -153,29 +153,29 @@ main.cc.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/main.cc.s
 .PHONY : main.cc.s
 
-src/ActionInitialization.o: src/ActionInitialization.cc.o
-.PHONY : src/ActionInitialization.o
+src/ActionInitalization.o: src/ActionInitalization.cc.o
+.PHONY : src/ActionInitalization.o
 
 # target to build an object file
-src/ActionInitialization.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ActionInitialization.cc.o
-.PHONY : src/ActionInitialization.cc.o
+src/ActionInitalization.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ActionInitalization.cc.o
+.PHONY : src/ActionInitalization.cc.o
 
-src/ActionInitialization.i: src/ActionInitialization.cc.i
-.PHONY : src/ActionInitialization.i
+src/ActionInitalization.i: src/ActionInitalization.cc.i
+.PHONY : src/ActionInitalization.i
 
 # target to preprocess a source file
-src/ActionInitialization.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ActionInitialization.cc.i
-.PHONY : src/ActionInitialization.cc.i
+src/ActionInitalization.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ActionInitalization.cc.i
+.PHONY : src/ActionInitalization.cc.i
 
-src/ActionInitialization.s: src/ActionInitialization.cc.s
-.PHONY : src/ActionInitialization.s
+src/ActionInitalization.s: src/ActionInitalization.cc.s
+.PHONY : src/ActionInitalization.s
 
 # target to generate assembly for a file
-src/ActionInitialization.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ActionInitialization.cc.s
-.PHONY : src/ActionInitialization.cc.s
+src/ActionInitalization.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ActionInitalization.cc.s
+.PHONY : src/ActionInitalization.cc.s
 
 src/DetectorConstruction.o: src/DetectorConstruction.cc.o
 .PHONY : src/DetectorConstruction.o
@@ -333,9 +333,9 @@ help:
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
-	@echo "... src/ActionInitialization.o"
-	@echo "... src/ActionInitialization.i"
-	@echo "... src/ActionInitialization.s"
+	@echo "... src/ActionInitalization.o"
+	@echo "... src/ActionInitalization.i"
+	@echo "... src/ActionInitalization.s"
 	@echo "... src/DetectorConstruction.o"
 	@echo "... src/DetectorConstruction.i"
 	@echo "... src/DetectorConstruction.s"

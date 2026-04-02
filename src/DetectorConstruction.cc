@@ -109,7 +109,7 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
 
     new G4PVPlacement(
         rot,
-        G4ThreeVector(0, 0, 60.0*cm),
+        G4ThreeVector(0, 0, 38*cm),
         logicPipe,
         "PipePV",
         logicWorld,
@@ -139,7 +139,7 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     // 🔥 DETECTOR DIPINDAH KE SAMPING (arah X)
     new G4PVPlacement(
         nullptr,
-        G4ThreeVector(20.0*cm, 0, 0),  // posisi samping sumber
+        G4ThreeVector(16.6*cm, 0, 0),  // posisi samping sumber
         logicNaI,
         "NaiPV",
         logicWorld,

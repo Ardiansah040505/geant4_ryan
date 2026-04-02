@@ -3,7 +3,7 @@ crack: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o \
   CMakeFiles/crack.dir/main.cc.o \
-  CMakeFiles/crack.dir/src/ActionInitialization.cc.o \
+  CMakeFiles/crack.dir/src/ActionInitalization.cc.o \
   CMakeFiles/crack.dir/src/DetectorConstruction.cc.o \
   CMakeFiles/crack.dir/src/EventAction.cc.o \
   CMakeFiles/crack.dir/src/PhysicsList.cc.o \
@@ -137,7 +137,7 @@ crack: \
 
 CMakeFiles/crack.dir/main.cc.o:
 
-CMakeFiles/crack.dir/src/ActionInitialization.cc.o:
+CMakeFiles/crack.dir/src/ActionInitalization.cc.o:
 
 CMakeFiles/crack.dir/src/DetectorConstruction.cc.o:
 
