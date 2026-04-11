@@ -12,6 +12,17 @@
 # Open OpenGL viewer
 /vis/open OGL 800x800-0+0
 
+/gps/particle ion
+/gps/ion 55 137
+
+/gps/pos/type Point
+/gps/pos/centre 0 0 1.55 cm
+
+/gps/ene/type Mono
+/gps/ene/mono 0 eV
+
+/process/had/rdm/thresholdForVeryLongDecayTime 1.0e+60 year
+
 # Draw geometry
 /vis/drawVolume
 

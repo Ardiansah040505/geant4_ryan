@@ -3,8 +3,10 @@
 
 #include "G4VSensitiveDetector.hh"
 #include "globals.hh"
+#include <vector>
 
 class G4Step;
+class EventAction;
 
 class SensitiveDetector : public G4VSensitiveDetector
 {
@@ -13,6 +15,9 @@ class SensitiveDetector : public G4VSensitiveDetector
         virtual ~SensitiveDetector();
 
         virtual G4bool ProcessHits(G4Step* step, G4TouchableHistory*) override;
+
+    private :
+        EventAction* fEventAction;
 };
 
 

@@ -1,7 +1,7 @@
 #include "EventAction.hh"
 #include "G4Event.hh"
 
-G4int EventAction::fEventID = -1;
+G4int EventAction::fEventID = 0;
 
 EventAction::EventAction()
 : G4UserEventAction()
@@ -15,7 +15,7 @@ void EventAction::BeginOfEventAction(const G4Event* event)
     fEventID = event->GetEventID();
 }
 
-void EventAction::EndOfAction(const G4Event*)
+void EventAction::EndOfEventAction(const G4Event*)
 {}
 
 G4int EventAction::GetEventID()

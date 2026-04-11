@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/RunAction.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/src/RunAction.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/src/RunAction.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/RunAction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/RunAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserRunAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Types.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GlobalConfig.hh \
@@ -220,6 +220,15 @@ CMakeFiles/crack.dir/src/RunAction.cc.o: \
  /usr/include/c++/15.2.1/bits/parse_numbers.h \
  /usr/include/c++/15.2.1/bits/std_mutex.h \
  /usr/include/c++/15.2.1/bits/unique_lock.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Run.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
+ /usr/include/c++/15.2.1/vector \
+ /usr/include/c++/15.2.1/bits/stl_uninitialized.h \
+ /usr/include/c++/15.2.1/bits/stl_vector.h \
+ /usr/include/c++/15.2.1/bits/stl_bvector.h \
+ /usr/include/c++/15.2.1/bits/vector.tcc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SystemOfUnits.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Units/SystemOfUnits.h \
  /usr/include/c++/15.2.1/fstream \
  /usr/include/c++/15.2.1/x86_64-pc-linux-gnu/bits/basic_file.h \
  /usr/include/c++/15.2.1/x86_64-pc-linux-gnu/bits/c++io.h \

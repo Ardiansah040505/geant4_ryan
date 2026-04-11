@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/src/DetectorConstruction.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/src/DetectorConstruction.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/DetectorConstruction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/DetectorConstruction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VUserDetectorConstruction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ios.hh \
@@ -397,7 +397,7 @@ CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VReadOutGeometry.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SensitiveVolumeList.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSDFilter.hh \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/SensitiveDetector.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/SensitiveDetector.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSensitiveDetector.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VisAttributes.hh \
@@ -405,4 +405,5 @@ CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Colour.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Color.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VisAttributes.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Colour.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4RotationMatrix.hh

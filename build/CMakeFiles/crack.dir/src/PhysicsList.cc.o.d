@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/PhysicsList.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/src/PhysicsList.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/src/PhysicsList.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/PhysicsList.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/PhysicsList.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VModularPhysicsList.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VPhysicsConstructor.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleTable.hh \

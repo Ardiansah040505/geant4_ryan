@@ -8,7 +8,7 @@
 #include "G4Gamma.hh"
 #include "G4SystemOfUnits.hh"
 
-//Constructor
+// Constructor
 SensitiveDetector::SensitiveDetector(const G4String& name)
 : G4VSensitiveDetector(name)
 {}
@@ -16,26 +16,36 @@ SensitiveDetector::SensitiveDetector(const G4String& name)
 SensitiveDetector::~SensitiveDetector()
 {}
 
-//process hits
+// ProcessHits
 G4bool SensitiveDetector::ProcessHits(G4Step* step, G4TouchableHistory*)
 {
-    auto track = step -> GetTrack();
+    auto track = step->GetTrack();
 
-    //hanya gamma
+    // hanya gamma
     if (track->GetParticleDefinition() != G4Gamma::Definition())
         return false;
-    
-    //Hanya partikel yang terkena detektor yang dibaca
-    if (step->GetPreStepPoint()->GetStepStatus() != fGeomBoundary)
+
+    // hanya partikel yang masuk detektor (boundary crossing)
+    auto prePoint = step->GetPreStepPoint();
+    if (prePoint->GetStepStatus() != fGeomBoundary)
         return false;
 
-    //Gamma Energy
-    G4double energy = step->GetPreStepPoint()->GetKineticEnergy();
+    // ambil ID detector
+    G4int id = prePoint->GetTouchableHandle()->GetCopyNumber();
 
-    //tulis 
+    // ambil energi kinetik (MeV)
+    G4double energy = prePoint->GetKineticEnergy();
+
+    // ambil posisi (penting untuk tomography)
+    G4ThreeVector pos = prePoint->GetPosition();
+
+    // tulis ke file
     auto& file = RunAction::GetOutputFile();
     file << EventAction::GetEventID() << ","
-         << energy/MeV << "\n";
-    
+         << id << ","
+         << energy/MeV << ","
+         << pos.x()/cm << ","
+         << pos.y()/cm << "\n";
+
     return true;
 }

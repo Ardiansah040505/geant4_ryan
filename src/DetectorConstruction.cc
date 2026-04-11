@@ -15,8 +15,10 @@
 #include "G4SDManager.hh"
 #include "SensitiveDetector.hh"
 #include "G4VisAttributes.hh"
+#include "G4Colour.hh"
 
 #include "G4RotationMatrix.hh"
+#include <cmath>
 
 // Constructor & Destructor
 DetectorConstruction::DetectorConstruction()
@@ -44,7 +46,6 @@ void DetectorConstruction::defineMaterials()
     fCesium = nist->FindOrBuildMaterial("G4_Cs");
     fNaiTI  = nist->FindOrBuildMaterial("G4_SODIUM_IODIDE");
     fAl     = nist->FindOrBuildMaterial("G4_Al");
-
 }
 
 // =====================
@@ -55,7 +56,7 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     // =====================
     // World
     // =====================
-    auto solidWorld = new G4Box("WorldSolid", 50*cm, 50*cm, 50*cm);
+    auto solidWorld = new G4Box("WorldSolid", 70*cm, 70*cm, 70*cm);
     auto logicWorld = new G4LogicalVolume(solidWorld, fAir, "WorldLV");
     logicWorld->SetVisAttributes(G4VisAttributes::GetInvisible());
 
@@ -70,7 +71,7 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     );
 
     // =====================
-    // Source (Cs-137)
+    // Source
     // =====================
     auto solidSource = new G4Box("SourceSolid", 0.5*cm, 0.5*cm, 0.1*cm);
     auto logicSource = new G4LogicalVolume(solidSource, fCesium, "SourceLV");
@@ -88,7 +89,9 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
         0
     );
 
-    // Geometri Pipa
+    // =====================
+    // PIPE
+    // =====================
     auto solidPipe = new G4Tubs(
         "PipeSolid",
         20.0*cm,
@@ -99,17 +102,16 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     );
 
     auto logicPipe = new G4LogicalVolume(solidPipe, fAl, "PipeLV");
+
     auto pipeVis = new G4VisAttributes(G4Colour::Gray());
     logicPipe->SetVisAttributes(pipeVis);
 
-    auto rot = new G4RotationMatrix();
-    rot->rotateX(90*deg);
-
-
+    auto rotPipe = new G4RotationMatrix();
+    rotPipe->rotateX(90*deg);
 
     new G4PVPlacement(
-        rot,
-        G4ThreeVector(0, 0, 38*cm),
+        rotPipe,
+        G4ThreeVector(0, 0, 68*cm),
         logicPipe,
         "PipePV",
         logicWorld,
@@ -117,10 +119,8 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
         0
     );
 
-
-
     // =====================
-    // NaI(Tl) Detector
+    // NaI Detector (MULTI)
     // =====================
     auto solidNaI = new G4Tubs(
         "NaISolid",
@@ -134,18 +134,44 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     auto logicNaI = new G4LogicalVolume(solidNaI, fNaiTI, "NaILV");
 
     auto naiVis = new G4VisAttributes(G4Colour::Green());
+    naiVis->SetForceSolid(true);
     logicNaI->SetVisAttributes(naiVis);
 
-    // 🔥 DETECTOR DIPINDAH KE SAMPING (arah X)
-    new G4PVPlacement(
-        nullptr,
-        G4ThreeVector(16.6*cm, 0, 0),  // posisi samping sumber
-        logicNaI,
-        "NaiPV",
-        logicWorld,
-        false,
-        0
-    );
+    // =====================
+    // MULTI DETECTOR ARC
+    // =====================
+    G4int Ndet = 6;
+
+    G4double theta_min = 130.0 * deg;
+    G4double theta_max = 170.0 * deg;
+
+    G4double r = 20.0 * cm; // 🔥 diperbesar supaya kelihatan jelas
+
+    for (G4int i = 0; i < Ndet; i++)    
+    {
+        G4double phi = i * 360.0*deg / Ndet;
+
+        G4double x = r * std::cos(phi);
+        G4double y = r * std::sin(phi);
+        G4double z = 0.0; // pusat di sumber
+
+        G4ThreeVector pos(x, y, z);
+
+        // rotasi detector menghadap pusat
+        auto rot = new G4RotationMatrix();
+        rot->rotateZ(phi);
+
+        new G4PVPlacement(
+            rot,
+            pos,
+            logicNaI,
+            "NaIPV",
+            logicWorld,
+            false,
+            i
+        );
+    }
+    
 
     // =====================
     // Sensitive Detector

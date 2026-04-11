@@ -1,4 +1,5 @@
-#include "G4RunManager.hh"
+#include "G4MTRunManager.hh"
+#include "G4Threading.hh"
 #include "G4UImanager.hh"
 #include "G4UIExecutive.hh"
 #include "G4VisExecutive.hh"
@@ -13,7 +14,10 @@ int main (int argc, char** argv)
         ui = new G4UIExecutive(argc, argv);
     }
 
-    auto runManager = new G4RunManager();
+    auto runManager = new G4MTRunManager();
+
+    // set jumlah thread
+    runManager->SetNumberOfThreads(8);
 
     runManager->SetUserInitialization(new DetectorConstruction());
     runManager->SetUserInitialization(new PhysicsList());
@@ -30,9 +34,7 @@ int main (int argc, char** argv)
         G4String command = "/control/execute ";
         G4String filename = argv [1];
         uiManager->ApplyCommand(command + filename);
-
-
-    }else {
+    } else {
         uiManager->ApplyCommand("/control/execute vis.mac");
         ui->SessionStart();
         delete ui;

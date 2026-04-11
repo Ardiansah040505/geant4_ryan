@@ -1,4 +1,4 @@
-# Install script for directory: /home/ryan-diferensial/Learning_code/crack_detector_v3
+# Install script for directory: /home/ryan-diferensial/Learning_code/crack_multidetector
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -45,7 +45,7 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/ryan-diferensial/Learning_code/crack_detector_v3/build/install_local_manifest.txt"
+  file(WRITE "/home/ryan-diferensial/Learning_code/crack_multidetector/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -61,6 +61,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/ryan-diferensial/Learning_code/crack_detector_v3/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "/home/ryan-diferensial/Learning_code/crack_multidetector/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

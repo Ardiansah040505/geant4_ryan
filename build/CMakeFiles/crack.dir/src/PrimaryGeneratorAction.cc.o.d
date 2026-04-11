@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/src/PrimaryGeneratorAction.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/src/PrimaryGeneratorAction.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/PrimaryGeneratorAction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/PrimaryGeneratorAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GeneralParticleSource.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \

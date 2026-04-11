@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/ryan-diferensial/Learning_code/crack_detector_v3/build/cmake_install.cmake"
+		"/home/ryan-diferensial/Learning_code/crack_multidetector/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

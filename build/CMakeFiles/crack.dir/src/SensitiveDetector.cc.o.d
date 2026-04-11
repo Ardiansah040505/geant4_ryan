@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/SensitiveDetector.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/src/SensitiveDetector.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/src/SensitiveDetector.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/SensitiveDetector.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/SensitiveDetector.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSensitiveDetector.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4CollectionNameVector.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
@@ -359,9 +359,9 @@ CMakeFiles/crack.dir/src/SensitiveDetector.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SensitiveVolumeList.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSDFilter.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/EventAction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/EventAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserEventAction.hh \
- /home/ryan-diferensial/Learning_code/crack_detector_v3/include/RunAction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector/include/RunAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserRunAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Step.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Track.hh \
