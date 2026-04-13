@@ -176,11 +176,18 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     // =====================
     // Sensitive Detector
     // =====================
-    auto sdManager = G4SDManager::GetSDMpointer();
-    auto naiSD = new SensitiveDetector("NaISD");
-
-    sdManager->AddNewDetector(naiSD);
-    logicNaI->SetSensitiveDetector(naiSD);
 
     return physWorld;
+}
+
+void DetectorConstruction::ConstructSDandField()
+{
+    auto sdManager = G4SDManager::GetSDMpointer();
+
+    auto naiSD = new SensitiveDetector("NaISD");
+    sdManager->AddNewDetector(naiSD);
+
+    SetSensitiveDetector("NaILV", naiSD);
+
+    G4cout << ">>> SD ATTACHED TO NaILV <<<" << G4endl;
 }

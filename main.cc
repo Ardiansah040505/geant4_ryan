@@ -16,14 +16,13 @@ int main (int argc, char** argv)
 
     auto runManager = new G4MTRunManager();
 
-    // set jumlah thread
     runManager->SetNumberOfThreads(8);
 
     runManager->SetUserInitialization(new DetectorConstruction());
     runManager->SetUserInitialization(new PhysicsList());
     runManager->SetUserInitialization(new ActionInitialization());
 
-    runManager->Initialize();
+    // ❌ JANGAN initialize di sini
 
     auto uiManager = G4UImanager::GetUIpointer();
 

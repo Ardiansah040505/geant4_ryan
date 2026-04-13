@@ -8,14 +8,14 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/main.cc" "CMakeFiles/crack.dir/main.cc.o" "gcc" "CMakeFiles/crack.dir/main.cc.o.d"
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/src/ActionInitialization.cc" "CMakeFiles/crack.dir/src/ActionInitialization.cc.o" "gcc" "CMakeFiles/crack.dir/src/ActionInitialization.cc.o.d"
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/src/DetectorConstruction.cc" "CMakeFiles/crack.dir/src/DetectorConstruction.cc.o" "gcc" "CMakeFiles/crack.dir/src/DetectorConstruction.cc.o.d"
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/src/EventAction.cc" "CMakeFiles/crack.dir/src/EventAction.cc.o" "gcc" "CMakeFiles/crack.dir/src/EventAction.cc.o.d"
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/src/PhysicsList.cc" "CMakeFiles/crack.dir/src/PhysicsList.cc.o" "gcc" "CMakeFiles/crack.dir/src/PhysicsList.cc.o.d"
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/src/PrimaryGeneratorAction.cc" "CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o" "gcc" "CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o.d"
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/src/RunAction.cc" "CMakeFiles/crack.dir/src/RunAction.cc.o" "gcc" "CMakeFiles/crack.dir/src/RunAction.cc.o.d"
-  "/home/ryan-diferensial/Learning_code/crack_multidetector/src/SensitiveDetector.cc" "CMakeFiles/crack.dir/src/SensitiveDetector.cc.o" "gcc" "CMakeFiles/crack.dir/src/SensitiveDetector.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/main.cc" "CMakeFiles/crack.dir/main.cc.o" "gcc" "CMakeFiles/crack.dir/main.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/src/ActionInitialization.cc" "CMakeFiles/crack.dir/src/ActionInitialization.cc.o" "gcc" "CMakeFiles/crack.dir/src/ActionInitialization.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/src/DetectorConstruction.cc" "CMakeFiles/crack.dir/src/DetectorConstruction.cc.o" "gcc" "CMakeFiles/crack.dir/src/DetectorConstruction.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/src/EventAction.cc" "CMakeFiles/crack.dir/src/EventAction.cc.o" "gcc" "CMakeFiles/crack.dir/src/EventAction.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/src/PhysicsList.cc" "CMakeFiles/crack.dir/src/PhysicsList.cc.o" "gcc" "CMakeFiles/crack.dir/src/PhysicsList.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/src/PrimaryGeneratorAction.cc" "CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o" "gcc" "CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/src/RunAction.cc" "CMakeFiles/crack.dir/src/RunAction.cc.o" "gcc" "CMakeFiles/crack.dir/src/RunAction.cc.o.d"
+  "/data/mahasiswa/ardian/detector/multi_detector/geant4_ryan/src/SensitiveDetector.cc" "CMakeFiles/crack.dir/src/SensitiveDetector.cc.o" "gcc" "CMakeFiles/crack.dir/src/SensitiveDetector.cc.o.d"
   "" "crack" "gcc" "CMakeFiles/crack.dir/link.d"
   )
 

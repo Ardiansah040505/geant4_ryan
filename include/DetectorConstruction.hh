@@ -16,6 +16,7 @@ class DetectorConstruction : public G4VUserDetectorConstruction
         virtual ~DetectorConstruction();
 
         virtual G4VPhysicalVolume* Construct();
+        virtual void ConstructSDandField() override;
 
     private :
         void defineMaterials();
