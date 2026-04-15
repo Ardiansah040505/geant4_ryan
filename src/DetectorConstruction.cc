@@ -2,11 +2,9 @@
 
 #include "G4Material.hh"
 #include "G4NistManager.hh"
-#include "G4Element.hh"
 
 #include "G4Box.hh"
 #include "G4Tubs.hh"
-#include "G4SubtractionSolid.hh"
 #include "G4SystemOfUnits.hh"
 
 #include "G4LogicalVolume.hh"
@@ -17,26 +15,37 @@
 #include "G4VisAttributes.hh"
 #include "G4Colour.hh"
 
+#include "ScanConfig.hh"
+
 #include "G4RotationMatrix.hh"
 #include <cmath>
 
-// Constructor & Destructor
+// =====================
+// Constructor
+// =====================
 DetectorConstruction::DetectorConstruction()
-: G4VUserDetectorConstruction()
+: G4VUserDetectorConstruction(),
+  fScanX(0), fScanY(0)
 {}
 
+// =====================
 DetectorConstruction::~DetectorConstruction()
 {}
 
-// Construct
+// =====================
+void DetectorConstruction::SetScanPosition(double x, double y)
+{
+    fScanX = x;
+    fScanY = y;
+}
+
+// =====================
 G4VPhysicalVolume* DetectorConstruction::Construct()
 {
     defineMaterials();
     return ConstructWorld();
 }
 
-// =====================
-// Materials
 // =====================
 void DetectorConstruction::defineMaterials()
 {
@@ -49,12 +58,10 @@ void DetectorConstruction::defineMaterials()
 }
 
 // =====================
-// Geometry
-// =====================
 G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
 {
     // =====================
-    // World
+    // WORLD
     // =====================
     auto solidWorld = new G4Box("WorldSolid", 70*cm, 70*cm, 70*cm);
     auto logicWorld = new G4LogicalVolume(solidWorld, fAir, "WorldLV");
@@ -71,7 +78,16 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     );
 
     // =====================
-    // Source
+    // OFFSET (SCAN)
+    // =====================
+    G4ThreeVector offset(
+        ScanConfig::scanX * cm,
+        ScanConfig::scanY * cm,
+        0
+    );
+
+    // =====================
+    // SOURCE (ikut geser)
     // =====================
     auto solidSource = new G4Box("SourceSolid", 0.5*cm, 0.5*cm, 0.1*cm);
     auto logicSource = new G4LogicalVolume(solidSource, fCesium, "SourceLV");
@@ -81,7 +97,7 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
 
     new G4PVPlacement(
         nullptr,
-        G4ThreeVector(0, 0, 0),
+        offset,
         logicSource,
         "SourcePV",
         logicWorld,
@@ -90,7 +106,7 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     );
 
     // =====================
-    // PIPE
+    // PIPE (TETAP)
     // =====================
     auto solidPipe = new G4Tubs(
         "PipeSolid",
@@ -120,7 +136,7 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     );
 
     // =====================
-    // NaI Detector (MULTI)
+    // DETECTOR (ikut geser)
     // =====================
     auto solidNaI = new G4Tubs(
         "NaISolid",
@@ -137,27 +153,19 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
     naiVis->SetForceSolid(true);
     logicNaI->SetVisAttributes(naiVis);
 
-    // =====================
-    // MULTI DETECTOR ARC
-    // =====================
     G4int Ndet = 6;
+    G4double r = 20.0 * cm;
 
-    G4double theta_min = 130.0 * deg;
-    G4double theta_max = 170.0 * deg;
-
-    G4double r = 20.0 * cm; // 🔥 diperbesar supaya kelihatan jelas
-
-    for (G4int i = 0; i < Ndet; i++)    
+    for (G4int i = 0; i < Ndet; i++)
     {
         G4double phi = i * 360.0*deg / Ndet;
 
         G4double x = r * std::cos(phi);
         G4double y = r * std::sin(phi);
-        G4double z = 0.0; // pusat di sumber
 
-        G4ThreeVector pos(x, y, z);
+        // posisi relatif + offset
+        G4ThreeVector pos = G4ThreeVector(x, y, 0) + offset;
 
-        // rotasi detector menghadap pusat
         auto rot = new G4RotationMatrix();
         rot->rotateZ(phi);
 
@@ -171,16 +179,19 @@ G4VPhysicalVolume* DetectorConstruction::ConstructWorld()
             i
         );
     }
-    
-
-    // =====================
-    // Sensitive Detector
-    // =====================
-    auto sdManager = G4SDManager::GetSDMpointer();
-    auto naiSD = new SensitiveDetector("NaISD");
-
-    sdManager->AddNewDetector(naiSD);
-    logicNaI->SetSensitiveDetector(naiSD);
 
     return physWorld;
+}
+
+// =====================
+void DetectorConstruction::ConstructSDandField()
+{
+    auto sdManager = G4SDManager::GetSDMpointer();
+
+    auto naiSD = new SensitiveDetector("NaISD");
+    sdManager->AddNewDetector(naiSD);
+
+    SetSensitiveDetector("NaILV", naiSD);
+
+    G4cout << ">>> SD ATTACHED TO NaILV <<<" << G4endl;
 }

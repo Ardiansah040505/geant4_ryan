@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_multidetector/src/PrimaryGeneratorAction.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PrimaryGeneratorAction.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_multidetector/include/PrimaryGeneratorAction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/include/PrimaryGeneratorAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GeneralParticleSource.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
@@ -376,4 +376,6 @@ CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ApplicationState.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UIparameter.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GeneralParticleSourceData.hh \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Event.hh
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Event.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SystemOfUnits.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/include/ScanConfig.hh

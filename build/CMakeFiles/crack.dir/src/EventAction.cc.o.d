@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/EventAction.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_multidetector/src/EventAction.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/EventAction.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_multidetector/include/EventAction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/include/EventAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserEventAction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ios.hh \
@@ -220,11 +220,12 @@ CMakeFiles/crack.dir/src/EventAction.cc.o: \
  /usr/include/c++/15.2.1/bits/parse_numbers.h \
  /usr/include/c++/15.2.1/bits/std_mutex.h \
  /usr/include/c++/15.2.1/bits/unique_lock.h \
- /usr/include/c++/15.2.1/vector \
- /usr/include/c++/15.2.1/bits/stl_uninitialized.h \
- /usr/include/c++/15.2.1/bits/stl_vector.h \
- /usr/include/c++/15.2.1/bits/stl_bvector.h \
- /usr/include/c++/15.2.1/bits/vector.tcc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/include/RunAction.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserRunAction.hh \
+ /usr/include/c++/15.2.1/fstream \
+ /usr/include/c++/15.2.1/x86_64-pc-linux-gnu/bits/basic_file.h \
+ /usr/include/c++/15.2.1/x86_64-pc-linux-gnu/bits/c++io.h \
+ /usr/include/c++/15.2.1/bits/fstream.tcc \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Event.hh \
  /usr/include/c++/15.2.1/set /usr/include/c++/15.2.1/bits/stl_set.h \
  /usr/include/c++/15.2.1/bits/stl_multiset.h \
@@ -241,6 +242,11 @@ CMakeFiles/crack.dir/src/EventAction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/pwdefs.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4HCofThisEvent.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VHitsCollection.hh \
+ /usr/include/c++/15.2.1/vector \
+ /usr/include/c++/15.2.1/bits/stl_uninitialized.h \
+ /usr/include/c++/15.2.1/bits/stl_vector.h \
+ /usr/include/c++/15.2.1/bits/stl_bvector.h \
+ /usr/include/c++/15.2.1/bits/vector.tcc \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4DCofThisEvent.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VDigiCollection.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TrajectoryContainer.hh \
@@ -258,4 +264,229 @@ CMakeFiles/crack.dir/src/EventAction.cc.o: \
  /usr/include/c++/15.2.1/bits/atomic_lockfree_defines.h \
  /usr/include/c++/15.2.1/backward/auto_ptr.h \
  /usr/include/c++/15.2.1/pstl/glue_memory_defs.h \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VUserEventInformation.hh
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VUserEventInformation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4RunManager.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Event.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4EventManager.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4StackManager.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserStackingAction.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ClassificationOfNewTrack.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4StackedTrack.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TrackStack.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SmartTrackStack.hh \
+ /usr/include/c++/15.2.1/array /usr/include/c++/15.2.1/compare \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SubEventTrackStack.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SubEvent.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Track.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Units/PhysicalConstants.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Units/SystemOfUnits.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/trkdefs.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4LogicalVolume.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Region.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GeomSplitter.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/geomwdefs.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AutoLock.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Threading.hh \
+ /usr/include/c++/15.2.1/chrono \
+ /usr/include/c++/15.2.1/condition_variable \
+ /usr/include/c++/15.2.1/future \
+ /usr/include/c++/15.2.1/bits/atomic_futex.h \
+ /usr/include/c++/15.2.1/atomic \
+ /usr/include/c++/15.2.1/bits/std_function.h \
+ /usr/include/c++/15.2.1/bits/std_thread.h /usr/include/c++/15.2.1/thread \
+ /usr/include/c++/15.2.1/bits/this_thread_sleep.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Region.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VPhysicalVolume.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/geomdefs.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4RotationMatrix.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/Rotation.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationInterfaces.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/LorentzVector.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/LorentzVector.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/AxisAngle.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/AxisAngle.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationInterfaces.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationX.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationX.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationY.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationY.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationZ.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/RotationZ.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Vector/Rotation.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VPhysicalVolume.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4LogicalVolume.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4DynamicParticle.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ElectronOccupancy.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Log.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4IEEE754.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4LorentzVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleDefinition.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PDefManager.hh \
+ /usr/include/c++/15.2.1/stdlib.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleDefinition.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleMomentum.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4DynamicParticle.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TrackStatus.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TouchableHandle.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VTouchable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TouchableHistory.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationHistory.hh \
+ /usr/include/assert.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AffineTransform.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Transform3D.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Geometry/Transform3D.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Geometry/Transform3D.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Geometry/Point3D.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Geometry/BasicVector3D.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Geometry/Vector3D.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Geometry/Normal3D.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AffineTransform.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLevel.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLevelRep.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLevelRep.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLevel.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationHistoryPool.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationHistory.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TouchableHistory.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ReferenceCountedHandle.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VUserTrackInformation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PhysicsModelCatalog.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Material.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Element.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ElementTable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ElementVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4IonisParamElm.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Isotope.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4IsotopeVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4IonisParamMat.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4DensityEffectCalculator.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4MaterialPropertiesTable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4MaterialPropertiesIndex.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4MaterialPropertyVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PhysicsFreeVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PhysicsVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PhysicsVectorType.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PhysicsVector.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4MaterialTable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SandiaTable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4OrderedTable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4DataVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4DataVector.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Track.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Step.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4StepPoint.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SteppingControl.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4StepStatus.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4StepPoint.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TrackVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Step.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PrimaryTransformer.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleTable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleTableIterator.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleTable.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TrackingManager.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SteppingManager.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Navigator.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NormalNavigation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VNavigation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSolid.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSolid.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AuxiliaryNavServices.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AuxiliaryNavServices.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NormalNavigation.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VoxelNavigation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLogger.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4BlockingList.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4BlockingList.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SmartVoxelProxy.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SmartVoxelProxy.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SmartVoxelNode.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SmartVoxelNode.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SmartVoxelHeader.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SmartVoxelHeader.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VoxelNavigation.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParameterisedNavigation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VPVParameterisation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VVolumeMaterialScanner.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParameterisedNavigation.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ReplicaNavigation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ReplicaNavigation.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4RegularNavigation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VExternalNavigation.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Navigator.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NoProcess.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VProcess.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/Randomize.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/Randomize.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/DualRand.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandomEngine.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandomEngine.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/JamesRandom.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/MixMaxRng.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/MTwistEngine.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RanecuEngine.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RanluxEngine.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/Ranlux64Engine.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RanluxppEngine.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RanshiEngine.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandBinomial.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/Random.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/Random.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Utility/memory.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandBinomial.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandBreitWigner.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandFlat.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Utility/thread_local.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandFlat.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandBreitWigner.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandChiSquare.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandChiSquare.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandExponential.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandExponential.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandExpZiggurat.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandBit.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandBit.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGamma.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGamma.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGauss.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGauss.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGaussQ.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGaussQ.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGaussZiggurat.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGeneral.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandGeneral.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandLandau.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandLandau.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandPoissonQ.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandPoisson.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandPoisson.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandPoissonQ.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandStudentT.h \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/CLHEP/Random/RandStudentT.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PhysicsTable.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4PhysicsTable.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VParticleChange.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VParticleChange.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ForceCondition.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GPILSelection.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleChange.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ParticleChange.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ProcessType.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ProcessManager.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ProcessVector.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ProcessVector.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ProcessManager.icc \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserSteppingAction.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSteppingVerbose.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/trkgdefs.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TrackingMessenger.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UImessenger.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UIdirectory.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UIcommand.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ApplicationState.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UIparameter.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4UserTrackingAction.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4RunManagerKernel.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/rundefs.hh \
+ /usr/include/c++/15.2.1/list /usr/include/c++/15.2.1/bits/stl_list.h \
+ /usr/include/c++/15.2.1/bits/list.tcc

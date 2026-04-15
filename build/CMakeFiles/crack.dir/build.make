@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector
+CMAKE_SOURCE_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector_v2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector/build
+CMAKE_BINARY_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/crack.dir/depend.make
@@ -73,116 +73,130 @@ CMakeFiles/crack.dir/codegen:
 .PHONY : CMakeFiles/crack.dir/codegen
 
 CMakeFiles/crack.dir/main.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/main.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/main.cc
+CMakeFiles/crack.dir/main.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/main.cc
 CMakeFiles/crack.dir/main.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/crack.dir/main.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/main.cc.o -MF CMakeFiles/crack.dir/main.cc.o.d -o CMakeFiles/crack.dir/main.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/main.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/crack.dir/main.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/main.cc.o -MF CMakeFiles/crack.dir/main.cc.o.d -o CMakeFiles/crack.dir/main.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/main.cc
 
 CMakeFiles/crack.dir/main.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/main.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/main.cc > CMakeFiles/crack.dir/main.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/main.cc > CMakeFiles/crack.dir/main.cc.i
 
 CMakeFiles/crack.dir/main.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/main.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/main.cc -o CMakeFiles/crack.dir/main.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/main.cc -o CMakeFiles/crack.dir/main.cc.s
 
 CMakeFiles/crack.dir/src/ActionInitialization.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/src/ActionInitialization.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/src/ActionInitialization.cc
+CMakeFiles/crack.dir/src/ActionInitialization.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ActionInitialization.cc
 CMakeFiles/crack.dir/src/ActionInitialization.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/crack.dir/src/ActionInitialization.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/ActionInitialization.cc.o -MF CMakeFiles/crack.dir/src/ActionInitialization.cc.o.d -o CMakeFiles/crack.dir/src/ActionInitialization.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/src/ActionInitialization.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/crack.dir/src/ActionInitialization.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/ActionInitialization.cc.o -MF CMakeFiles/crack.dir/src/ActionInitialization.cc.o.d -o CMakeFiles/crack.dir/src/ActionInitialization.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ActionInitialization.cc
 
 CMakeFiles/crack.dir/src/ActionInitialization.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/ActionInitialization.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/src/ActionInitialization.cc > CMakeFiles/crack.dir/src/ActionInitialization.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ActionInitialization.cc > CMakeFiles/crack.dir/src/ActionInitialization.cc.i
 
 CMakeFiles/crack.dir/src/ActionInitialization.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/ActionInitialization.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/src/ActionInitialization.cc -o CMakeFiles/crack.dir/src/ActionInitialization.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ActionInitialization.cc -o CMakeFiles/crack.dir/src/ActionInitialization.cc.s
 
 CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/src/DetectorConstruction.cc
+CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/DetectorConstruction.cc
 CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/crack.dir/src/DetectorConstruction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/DetectorConstruction.cc.o -MF CMakeFiles/crack.dir/src/DetectorConstruction.cc.o.d -o CMakeFiles/crack.dir/src/DetectorConstruction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/src/DetectorConstruction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/crack.dir/src/DetectorConstruction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/DetectorConstruction.cc.o -MF CMakeFiles/crack.dir/src/DetectorConstruction.cc.o.d -o CMakeFiles/crack.dir/src/DetectorConstruction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/DetectorConstruction.cc
 
 CMakeFiles/crack.dir/src/DetectorConstruction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/DetectorConstruction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/src/DetectorConstruction.cc > CMakeFiles/crack.dir/src/DetectorConstruction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/DetectorConstruction.cc > CMakeFiles/crack.dir/src/DetectorConstruction.cc.i
 
 CMakeFiles/crack.dir/src/DetectorConstruction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/DetectorConstruction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/src/DetectorConstruction.cc -o CMakeFiles/crack.dir/src/DetectorConstruction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/DetectorConstruction.cc -o CMakeFiles/crack.dir/src/DetectorConstruction.cc.s
 
 CMakeFiles/crack.dir/src/EventAction.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/src/EventAction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/src/EventAction.cc
+CMakeFiles/crack.dir/src/EventAction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/EventAction.cc
 CMakeFiles/crack.dir/src/EventAction.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/crack.dir/src/EventAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/EventAction.cc.o -MF CMakeFiles/crack.dir/src/EventAction.cc.o.d -o CMakeFiles/crack.dir/src/EventAction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/src/EventAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/crack.dir/src/EventAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/EventAction.cc.o -MF CMakeFiles/crack.dir/src/EventAction.cc.o.d -o CMakeFiles/crack.dir/src/EventAction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/EventAction.cc
 
 CMakeFiles/crack.dir/src/EventAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/EventAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/src/EventAction.cc > CMakeFiles/crack.dir/src/EventAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/EventAction.cc > CMakeFiles/crack.dir/src/EventAction.cc.i
 
 CMakeFiles/crack.dir/src/EventAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/EventAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/src/EventAction.cc -o CMakeFiles/crack.dir/src/EventAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/EventAction.cc -o CMakeFiles/crack.dir/src/EventAction.cc.s
 
 CMakeFiles/crack.dir/src/PhysicsList.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/src/PhysicsList.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/src/PhysicsList.cc
+CMakeFiles/crack.dir/src/PhysicsList.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PhysicsList.cc
 CMakeFiles/crack.dir/src/PhysicsList.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/crack.dir/src/PhysicsList.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/PhysicsList.cc.o -MF CMakeFiles/crack.dir/src/PhysicsList.cc.o.d -o CMakeFiles/crack.dir/src/PhysicsList.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/src/PhysicsList.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/crack.dir/src/PhysicsList.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/PhysicsList.cc.o -MF CMakeFiles/crack.dir/src/PhysicsList.cc.o.d -o CMakeFiles/crack.dir/src/PhysicsList.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PhysicsList.cc
 
 CMakeFiles/crack.dir/src/PhysicsList.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/PhysicsList.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/src/PhysicsList.cc > CMakeFiles/crack.dir/src/PhysicsList.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PhysicsList.cc > CMakeFiles/crack.dir/src/PhysicsList.cc.i
 
 CMakeFiles/crack.dir/src/PhysicsList.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/PhysicsList.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/src/PhysicsList.cc -o CMakeFiles/crack.dir/src/PhysicsList.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PhysicsList.cc -o CMakeFiles/crack.dir/src/PhysicsList.cc.s
 
 CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/src/PrimaryGeneratorAction.cc
+CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PrimaryGeneratorAction.cc
 CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o -MF CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o.d -o CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/src/PrimaryGeneratorAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o -MF CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o.d -o CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PrimaryGeneratorAction.cc
 
 CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/src/PrimaryGeneratorAction.cc > CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PrimaryGeneratorAction.cc > CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.i
 
 CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/src/PrimaryGeneratorAction.cc -o CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/PrimaryGeneratorAction.cc -o CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.s
 
 CMakeFiles/crack.dir/src/RunAction.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/src/RunAction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/src/RunAction.cc
+CMakeFiles/crack.dir/src/RunAction.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/RunAction.cc
 CMakeFiles/crack.dir/src/RunAction.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/crack.dir/src/RunAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/RunAction.cc.o -MF CMakeFiles/crack.dir/src/RunAction.cc.o.d -o CMakeFiles/crack.dir/src/RunAction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/src/RunAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/crack.dir/src/RunAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/RunAction.cc.o -MF CMakeFiles/crack.dir/src/RunAction.cc.o.d -o CMakeFiles/crack.dir/src/RunAction.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/RunAction.cc
 
 CMakeFiles/crack.dir/src/RunAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/RunAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/src/RunAction.cc > CMakeFiles/crack.dir/src/RunAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/RunAction.cc > CMakeFiles/crack.dir/src/RunAction.cc.i
 
 CMakeFiles/crack.dir/src/RunAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/RunAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/src/RunAction.cc -o CMakeFiles/crack.dir/src/RunAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/RunAction.cc -o CMakeFiles/crack.dir/src/RunAction.cc.s
+
+CMakeFiles/crack.dir/src/ScanConfig.cc.o: CMakeFiles/crack.dir/flags.make
+CMakeFiles/crack.dir/src/ScanConfig.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ScanConfig.cc
+CMakeFiles/crack.dir/src/ScanConfig.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/crack.dir/src/ScanConfig.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/ScanConfig.cc.o -MF CMakeFiles/crack.dir/src/ScanConfig.cc.o.d -o CMakeFiles/crack.dir/src/ScanConfig.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ScanConfig.cc
+
+CMakeFiles/crack.dir/src/ScanConfig.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/ScanConfig.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ScanConfig.cc > CMakeFiles/crack.dir/src/ScanConfig.cc.i
+
+CMakeFiles/crack.dir/src/ScanConfig.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/ScanConfig.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/ScanConfig.cc -o CMakeFiles/crack.dir/src/ScanConfig.cc.s
 
 CMakeFiles/crack.dir/src/SensitiveDetector.cc.o: CMakeFiles/crack.dir/flags.make
-CMakeFiles/crack.dir/src/SensitiveDetector.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector/src/SensitiveDetector.cc
+CMakeFiles/crack.dir/src/SensitiveDetector.cc.o: /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/SensitiveDetector.cc
 CMakeFiles/crack.dir/src/SensitiveDetector.cc.o: CMakeFiles/crack.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/crack.dir/src/SensitiveDetector.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/SensitiveDetector.cc.o -MF CMakeFiles/crack.dir/src/SensitiveDetector.cc.o.d -o CMakeFiles/crack.dir/src/SensitiveDetector.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector/src/SensitiveDetector.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/crack.dir/src/SensitiveDetector.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/crack.dir/src/SensitiveDetector.cc.o -MF CMakeFiles/crack.dir/src/SensitiveDetector.cc.o.d -o CMakeFiles/crack.dir/src/SensitiveDetector.cc.o -c /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/SensitiveDetector.cc
 
 CMakeFiles/crack.dir/src/SensitiveDetector.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/crack.dir/src/SensitiveDetector.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector/src/SensitiveDetector.cc > CMakeFiles/crack.dir/src/SensitiveDetector.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/SensitiveDetector.cc > CMakeFiles/crack.dir/src/SensitiveDetector.cc.i
 
 CMakeFiles/crack.dir/src/SensitiveDetector.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/crack.dir/src/SensitiveDetector.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector/src/SensitiveDetector.cc -o CMakeFiles/crack.dir/src/SensitiveDetector.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/SensitiveDetector.cc -o CMakeFiles/crack.dir/src/SensitiveDetector.cc.s
 
 # Object files for target crack
 crack_OBJECTS = \
@@ -193,6 +207,7 @@ crack_OBJECTS = \
 "CMakeFiles/crack.dir/src/PhysicsList.cc.o" \
 "CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o" \
 "CMakeFiles/crack.dir/src/RunAction.cc.o" \
+"CMakeFiles/crack.dir/src/ScanConfig.cc.o" \
 "CMakeFiles/crack.dir/src/SensitiveDetector.cc.o"
 
 # External object files for target crack
@@ -205,6 +220,7 @@ crack: CMakeFiles/crack.dir/src/EventAction.cc.o
 crack: CMakeFiles/crack.dir/src/PhysicsList.cc.o
 crack: CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o
 crack: CMakeFiles/crack.dir/src/RunAction.cc.o
+crack: CMakeFiles/crack.dir/src/ScanConfig.cc.o
 crack: CMakeFiles/crack.dir/src/SensitiveDetector.cc.o
 crack: CMakeFiles/crack.dir/build.make
 crack: CMakeFiles/crack.dir/compiler_depend.ts
@@ -247,7 +263,7 @@ crack: /home/ryan-diferensial/Software/geant4-v11.4.0-install/lib/libG4clhep.so
 crack: /home/ryan-diferensial/Software/geant4-v11.4.0-install/lib/libG4ptl.so.3.0.0
 crack: /home/ryan-diferensial/Software/geant4-v11.4.0-install/lib/libG4zlib.so
 crack: CMakeFiles/crack.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable crack"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable crack"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/crack.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -259,6 +275,6 @@ CMakeFiles/crack.dir/clean:
 .PHONY : CMakeFiles/crack.dir/clean
 
 CMakeFiles/crack.dir/depend:
-	cd /home/ryan-diferensial/Learning_code/crack_multidetector/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ryan-diferensial/Learning_code/crack_multidetector /home/ryan-diferensial/Learning_code/crack_multidetector /home/ryan-diferensial/Learning_code/crack_multidetector/build /home/ryan-diferensial/Learning_code/crack_multidetector/build /home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles/crack.dir/DependInfo.cmake "--color=$(COLOR)" crack
+	cd /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ryan-diferensial/Learning_code/crack_multidetector_v2 /home/ryan-diferensial/Learning_code/crack_multidetector_v2 /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles/crack.dir/DependInfo.cmake "--color=$(COLOR)" crack
 .PHONY : CMakeFiles/crack.dir/depend
 

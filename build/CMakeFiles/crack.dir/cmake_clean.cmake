@@ -14,6 +14,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o.d"
   "CMakeFiles/crack.dir/src/RunAction.cc.o"
   "CMakeFiles/crack.dir/src/RunAction.cc.o.d"
+  "CMakeFiles/crack.dir/src/ScanConfig.cc.o"
+  "CMakeFiles/crack.dir/src/ScanConfig.cc.o.d"
   "CMakeFiles/crack.dir/src/SensitiveDetector.cc.o"
   "CMakeFiles/crack.dir/src/SensitiveDetector.cc.o.d"
   "crack"

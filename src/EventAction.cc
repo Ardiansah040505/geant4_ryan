@@ -1,24 +1,36 @@
 #include "EventAction.hh"
+#include "RunAction.hh"
+
 #include "G4Event.hh"
+#include "G4RunManager.hh"
 
-G4int EventAction::fEventID = 0;
-
+// ===============================
 EventAction::EventAction()
-: G4UserEventAction()
+: fEventCount(0)
 {}
 
+// ===============================
 EventAction::~EventAction()
 {}
 
-void EventAction::BeginOfEventAction(const G4Event* event)
+// ===============================
+void EventAction::BeginOfEventAction(const G4Event*)
 {
-    fEventID = event->GetEventID();
+    fEventCount = 0;
 }
 
-void EventAction::EndOfEventAction(const G4Event*)
-{}
-
-G4int EventAction::GetEventID()
+// ===============================
+void EventAction::AddCount()
 {
-    return fEventID;
+    fEventCount++;
+}
+
+// ===============================
+void EventAction::EndOfEventAction(const G4Event*)
+{
+    auto runAction = const_cast<RunAction*>(
+        static_cast<const RunAction*>(
+            G4RunManager::GetRunManager()->GetUserRunAction()));
+
+    runAction->AddCounts(fEventCount);
 }

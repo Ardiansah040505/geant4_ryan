@@ -9,6 +9,7 @@ crack: \
   CMakeFiles/crack.dir/src/PhysicsList.cc.o \
   CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o \
   CMakeFiles/crack.dir/src/RunAction.cc.o \
+  CMakeFiles/crack.dir/src/ScanConfig.cc.o \
   CMakeFiles/crack.dir/src/SensitiveDetector.cc.o \
   /home/ryan-diferensial/Software/geant4-v11.4.0-install/lib/libG4Tree.so \
   /home/ryan-diferensial/Software/geant4-v11.4.0-install/lib/libG4FR.so \
@@ -148,6 +149,8 @@ CMakeFiles/crack.dir/src/PhysicsList.cc.o:
 CMakeFiles/crack.dir/src/PrimaryGeneratorAction.cc.o:
 
 CMakeFiles/crack.dir/src/RunAction.cc.o:
+
+CMakeFiles/crack.dir/src/ScanConfig.cc.o:
 
 CMakeFiles/crack.dir/src/SensitiveDetector.cc.o:
 

@@ -3,28 +3,25 @@
 
 #include "G4UserEventAction.hh"
 #include "globals.hh"
-#include <vector>
 
 class G4Event;
 
 class EventAction : public G4UserEventAction
 {
-    public :
-        EventAction();
-        virtual ~EventAction();
+public:
+    EventAction();
+    virtual ~EventAction();
 
-        virtual void BeginOfEventAction(const G4Event*);
-        virtual void EndOfEventAction(const G4Event*);
+    void BeginOfEventAction(const G4Event*) override;
+    void EndOfEventAction(const G4Event*) override;
 
-        static G4int GetEventID();
+    // =========================
+    // UNTUK SENSITIVE DETECTOR
+    // =========================
+    void AddCount();   // ← WAJIB ADA
 
-        void AddEdep(G4int id, G4double edep);
-
-    public :
-        static G4int fEventID;
-
-        std::vector<G4double> fEdep;
+private:
+    int fEventCount;   // ← WAJIB ADA
 };
-
 
 #endif

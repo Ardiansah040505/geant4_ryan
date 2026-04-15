@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector
+CMAKE_SOURCE_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector_v2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector/build
+CMAKE_BINARY_DIR = /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles /home/ryan-diferensial/Learning_code/crack_multidetector/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_multidetector/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ryan-diferensial/Learning_code/crack_multidetector_v2/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -297,6 +297,30 @@ src/RunAction.cc.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/RunAction.cc.s
 .PHONY : src/RunAction.cc.s
 
+src/ScanConfig.o: src/ScanConfig.cc.o
+.PHONY : src/ScanConfig.o
+
+# target to build an object file
+src/ScanConfig.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ScanConfig.cc.o
+.PHONY : src/ScanConfig.cc.o
+
+src/ScanConfig.i: src/ScanConfig.cc.i
+.PHONY : src/ScanConfig.i
+
+# target to preprocess a source file
+src/ScanConfig.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ScanConfig.cc.i
+.PHONY : src/ScanConfig.cc.i
+
+src/ScanConfig.s: src/ScanConfig.cc.s
+.PHONY : src/ScanConfig.s
+
+# target to generate assembly for a file
+src/ScanConfig.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/crack.dir/build.make CMakeFiles/crack.dir/src/ScanConfig.cc.s
+.PHONY : src/ScanConfig.cc.s
+
 src/SensitiveDetector.o: src/SensitiveDetector.cc.o
 .PHONY : src/SensitiveDetector.o
 
@@ -351,6 +375,9 @@ help:
 	@echo "... src/RunAction.o"
 	@echo "... src/RunAction.i"
 	@echo "... src/RunAction.s"
+	@echo "... src/ScanConfig.o"
+	@echo "... src/ScanConfig.i"
+	@echo "... src/ScanConfig.s"
 	@echo "... src/SensitiveDetector.o"
 	@echo "... src/SensitiveDetector.i"
 	@echo "... src/SensitiveDetector.s"

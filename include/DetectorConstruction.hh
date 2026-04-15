@@ -11,29 +11,30 @@ class G4Material;
 
 class DetectorConstruction : public G4VUserDetectorConstruction
 {
-    public :
-        DetectorConstruction();
-        virtual ~DetectorConstruction();
+public:
+    DetectorConstruction();
+    virtual ~DetectorConstruction();
 
-        virtual G4VPhysicalVolume* Construct();
+    virtual G4VPhysicalVolume* Construct();
+    virtual void ConstructSDandField() override;
 
-    private :
-        void defineMaterials();
-        G4VPhysicalVolume* ConstructDetector();
-        G4VPhysicalVolume* ConstructWorld();
+    // ======================
+    // SCAN POSITION
+    // ======================
+    void SetScanPosition(double x, double y);
 
-        G4Material* fAir;
-        G4Material* fCesium;
-        G4Material* fNaiTI;
-        G4Material* fAl;
+private:
+    void defineMaterials();
+    G4VPhysicalVolume* ConstructWorld();
+
+    // scan offset
+    double fScanX;
+    double fScanY;
+
+    G4Material* fAir;
+    G4Material* fCesium;
+    G4Material* fNaiTI;
+    G4Material* fAl;
 };
-
-
-
-
-
-
-
-
 
 #endif

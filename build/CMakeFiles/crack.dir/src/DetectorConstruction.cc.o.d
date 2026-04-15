@@ -1,7 +1,7 @@
 CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
- /home/ryan-diferensial/Learning_code/crack_multidetector/src/DetectorConstruction.cc \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/src/DetectorConstruction.cc \
  /usr/include/stdc-predef.h \
- /home/ryan-diferensial/Learning_code/crack_multidetector/include/DetectorConstruction.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/include/DetectorConstruction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VUserDetectorConstruction.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4ios.hh \
@@ -302,7 +302,6 @@ CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NistMaterialBuilder.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Pow.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Exp.hh \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Element.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Box.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GeomTypes.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4GeomConfig.hh \
@@ -328,13 +327,6 @@ CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Box.icc \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Tubs.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Tubs.icc \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SubtractionSolid.hh \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4BooleanSolid.hh \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4DisplacedSolid.hh \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AffineTransform.hh \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AffineTransform.icc \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VBooleanProcessor.hh \
- /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4BooleanSolid.icc \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SystemOfUnits.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4LogicalVolume.hh \
  /usr/include/c++/15.2.1/memory \
@@ -365,6 +357,8 @@ CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VTouchable.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4TouchableHistory.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationHistory.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AffineTransform.hh \
+ /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4AffineTransform.icc \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLevel.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLevelRep.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4NavigationLevelRep.icc \
@@ -397,7 +391,7 @@ CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VReadOutGeometry.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4SensitiveVolumeList.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSDFilter.hh \
- /home/ryan-diferensial/Learning_code/crack_multidetector/include/SensitiveDetector.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/include/SensitiveDetector.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VSensitiveDetector.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/globals.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VisAttributes.hh \
@@ -406,4 +400,5 @@ CMakeFiles/crack.dir/src/DetectorConstruction.cc.o: \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Color.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4VisAttributes.icc \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4Colour.hh \
+ /home/ryan-diferensial/Learning_code/crack_multidetector_v2/include/ScanConfig.hh \
  /home/ryan-diferensial/Software/geant4-v11.4.0-install/include/Geant4/G4RotationMatrix.hh

@@ -1,46 +1,77 @@
 #include "RunAction.hh"
 #include "G4Run.hh"
 #include "G4SystemOfUnits.hh"
-
+#include "G4RunManager.hh"
 #include <fstream>
-#include <iomanip>
+#include "ScanConfig.hh"
 
-// static file
-std::ofstream RunAction::fOutputFiles;
-
+// ===============================
+// Constructor
+// ===============================
 RunAction::RunAction()
+: fScanX(0), fScanY(0), fTotalCounts(0)
 {}
 
+// ===============================
+// Destructor
+// ===============================
 RunAction::~RunAction()
 {}
 
-void RunAction::BeginOfRunAction(const G4Run*)
+// ===============================
+// Set posisi scan
+// ===============================
+void RunAction::SetScanPosition(double x, double y)
 {
-    fOutputFiles.open("Spectrum.csv");
-
-    // header disesuaikan dengan SensitiveDetector
-    fOutputFiles << "EventID,DetectorID,Energy_MeV,X_cm,Y_cm\n";
-
-    // optional: format angka lebih rapi
-    fOutputFiles << std::fixed << std::setprecision(6);
+    fScanX = x;
+    fScanY = y;
 }
 
+// ===============================
+// Tambah counts dari EventAction
+// ===============================
+void RunAction::AddCounts(int count)
+{
+    fTotalCounts += count;
+}
+
+// ===============================
+// Begin Run
+// ===============================
+void RunAction::BeginOfRunAction(const G4Run*)
+{
+    fTotalCounts = 0;
+
+    G4cout << "====================================\n";
+    G4cout << "Run mulai...\n";
+    G4cout << "Scan position: (" 
+           << fScanX/cm << ", " << fScanY/cm << ") cm\n";
+    G4cout << "====================================\n";
+}
+
+// ===============================
+// End Run
+// ===============================
 void RunAction::EndOfRunAction(const G4Run* run)
 {
-    // ambil jumlah event
     G4int nEvents = run->GetNumberOfEvent();
 
-    // info ke terminal (biar kamu tahu run berhasil)
+    // ======================
+    // SIMPAN HASIL SCAN
+    // ======================
+    std::ofstream file("scan_result.csv", std::ios::app);
+
+    file << ScanConfig::scanX << ","
+         << ScanConfig::scanY << ","
+         << fTotalCounts << ","
+         << nEvents << "\n";
+
+    file.close();
+
     G4cout << "====================================\n";
     G4cout << "Run selesai\n";
     G4cout << "Jumlah event : " << nEvents << "\n";
-    G4cout << "Output file  : Spectrum.csv\n";
+    G4cout << "Total counts : " << fTotalCounts << "\n";
+    G4cout << "Saved to scan_result.csv\n";
     G4cout << "====================================\n";
-
-    fOutputFiles.close();
-}
-
-std::ofstream& RunAction::GetOutputFile()
-{
-    return fOutputFiles;
 }

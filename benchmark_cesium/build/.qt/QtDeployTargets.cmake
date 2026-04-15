@@ -1,2 +1,0 @@
-set(__QT_DEPLOY_TARGET_benchmark_FILE /home/ryan-diferensial/Learning_code/benchmark_cesium/build/benchmark)
-set(__QT_DEPLOY_TARGET_benchmark_TYPE EXECUTABLE)
